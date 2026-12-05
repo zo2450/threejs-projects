@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orbital system</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="description" content="A small 3D orbital system where each orbit is a focus area and each planet is a link." />
+  </head>
+  <body>
+    <main>
+      <h1>Orbital system</h1>
+      <p class="lede">
+        Four focus areas as four orbits around a star. Hover a planet (or tab to its label) to light up its orbit;
+        click it to follow the link. Move the cursor to tilt the system.
+      </p>
+      <div class="stage">
+        <div class="orbit" id="orbit">
+          <canvas aria-hidden="true"></canvas>
+          <nav aria-label="Focus areas">
+            <ul class="orbit-labels">
+              <li><a href="#identity" style="--c: #8ea6ff">Identity &amp; access</a></li>
+              <li><a href="#detection" style="--c: #6fe3ef">Threat detection</a></li>
+              <li><a href="#pqc" style="--c: #c8a6ff">Post-quantum crypto</a></li>
+              <li><a href="#community" style="--c: #ffb547">Community</a></li>
+            </ul>
+          </nav>
+        </div>
+        <p id="caption" aria-live="polite"></p>
+      </div>
+      <footer>
+        Built by <a href="https://zohair-portfolio-eta.vercel.app">Zohair Syed</a> for Hashir Asad's portfolio.
+        <a href="https://github.com/zo2450/threejs-projects/tree/main/orbital-system">Source on GitHub</a>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

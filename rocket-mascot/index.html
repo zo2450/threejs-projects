@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rocket mascot</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="description" content="A 3D rocket mascot that watches the cursor, blinks, and launches when clicked." />
+  </head>
+  <body>
+    <main>
+      <h1>Rocket mascot</h1>
+      <p class="lede">A little rocket that leans toward your cursor and blinks. Click it (or press Enter) to launch it.</p>
+      <div class="stage">
+        <button type="button" class="rocket" id="rocket" aria-label="Launch the rocket">
+          <canvas aria-hidden="true"></canvas>
+        </button>
+      </div>
+      <footer>
+        Built by <a href="https://zohair-portfolio-eta.vercel.app">Zohair Syed</a> for Hashir Asad's portfolio.
+        <a href="https://github.com/zo2450/threejs-projects/tree/main/rocket-mascot">Source on GitHub</a>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
